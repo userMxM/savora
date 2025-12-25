@@ -1,0 +1,165 @@
+--------------------------------------------------
+PRÁCTICA: Menú Mediterráneo Dinámico con jQuery y JavaScript
+--------------------------------------------------
+
+1. OBJETIVO
+Desarrollar una página web que muestre un menú de platos mediterráneos cargados dinámicamente desde un archivo JSON usando jQuery para la consulta y JavaScript para el renderizado y manejo de eventos.
+
+2. ESTRUCTURA HTML REQUERIDA
+
+Asegúrate de incluir los siguientes elementos en tu HTML:
+
+- Filtros de menú (pestañas):
+
+<ul class="nav nav-pills justify-content-center" id="menuTabs" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="menu-starters-tab" data-bs-toggle="pill" data-bs-target="#menu-starters" type="button" role="tab">Entradas</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="menu-mains-tab" data-bs-toggle="pill" data-bs-target="#menu-mains" type="button" role="tab">Platos principales</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="menu-desserts-tab" data-bs-toggle="pill" data-bs-target="#menu-desserts" type="button" role="tab">Postres</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="menu-drinks-tab" data-bs-toggle="pill" data-bs-target="#menu-drinks" type="button" role="tab">Bebidas</button>
+  </li>
+</ul>
+
+- Contenedor para mostrar el menú dinámico:
+
+<div id="menuTabContent"></div>
+
+- Selector de moneda (requerido):
+
+Debes agregar un selector de tipo de cambio con el id tipoCambio. Este elemento es obligatorio y debe estar presente en el HTML. Por defecto, debe estar seleccionada la opción "Dólar estadounidense (USD)", ya que los precios en el JSON están expresados en dólares.
+
+Ejemplo de cómo debe estar referenciado:
+- Un elemento <select> con id="tipoCambio" ubicado donde el usuario pueda elegir la moneda.
+
+3. EVENTOS Y REFERENCIAS
+
+- Los botones de las pestañas deben tener el evento click (esto lo gestiona el script automáticamente).
+- El selector de moneda debe tener el evento change para actualizar los precios según la moneda seleccionada.
+
+4. ESTRUCTURA DE LOS OBJETOS GENERADOS AUTOMÁTICAMENTE EN EL HTML
+
+Por cada plato del menú, el script generará automáticamente el siguiente bloque dentro de #menuTabContent:
+
+<div class="row gy-4">
+  <div class="col-lg-6">
+    <div class="menu-item">
+      <div class="menu-item-image">
+        <img src="URL_IMAGEN" class="img-fluid" alt="NOMBRE_PLATO">
+      </div>
+      <div class="menu-item-content">
+        <div class="menu-item-header">
+          <h4>NOMBRE_PLATO</h4>
+        </div>
+        <p>DESCRIPCION_PLATO</p>
+        <div class="menu-item-footer">
+          <span class="price">SIMBOLO_MONEDA PRECIO_CONVERTIDO</span> (el precio convertido según el tipo de cambio seleccionado; por defecto USD)
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ...más platos... -->
+</div>
+
+5. RECOMENDACIONES
+
+- No modifiques los id de los elementos mencionados, ya que el script depende de ellos.
+- Asegúrate de que el archivo JSON esté accesible en la ruta indicada.
+- Si agregas nuevas categorías, actualiza el objeto tabMap en el script y los botones en el HTML.
+
+6. FLUJO DE TRABAJO
+
+- Al cargar la página, el menú se mostrará automáticamente con la categoría "Entradas".
+- Al hacer clic en cada pestaña, se mostrará la categoría correspondiente.
+- Si se selecciona una moneda diferente, los precios se actualizarán automáticamente.
+
+7. ARCHIVOS INVOLUCRADOS
+
+- index.html (estructura y objetos HTML)
+- assets/json/menu_mediterraneo.json (datos de los platos)
+- assets/js/script.js (lógica de carga y renderizado)
+
+--------------------------------------------------
+¡Sigue estas instrucciones y consulta el código de ejemplo para completar la práctica!
+--------------------------------------------------
+
+8) Problemas comunes y cómo identificarlos (sin código)
+- JSON mal formado: el parseo fallará; revisar el archivo con un validador JSON.
+- Nombres de claves distintos: mapear los nombres del JSON a los nombres esperados por la UI o adaptar la UI a la estructura real.
+- Rutas de imagen incorrectas: verificar que las rutas apunten a archivos existentes; usar rutas relativas correctas.
+- CORS en peticiones remotas: si la petición es a otro dominio y falla, revisar la política CORS del servidor remoto.
+
+9) Integración con las secciones del HTML (qué debes verificar en la página)
+- Verificar que en el HTML exista un contenedor único para el contenido dinámico del menú (por ejemplo, un elemento con id "menuTabContent").
+- Confirmar que las pestañas (botones) en el HTML tengan identificadores o atributos que permitan asociarlas a las claves del JSON.
+- Acordar un mapeo claro: por ejemplo, el id del botón "menu-starters-tab" corresponde a la clave "Entradas" en el JSON. Mantener esa convención documentada.
+
+10) Criterios de entrega / comprobación (qué se debe presentar para considerar la práctica completa)
+- Archivo JSON con la estructura definida y datos para cada categoría.
+- Archivo JavaScript (implementación) que:
+  - Recupera el JSON, lo valida y lo almacena temporalmente.
+  - Mapea las pestañas a las categorías y renderiza correctamente cada plato en el contenedor.
+  - Maneja estados de carga, error y vacío.
+- Index.html con las pestañas y el contenedor preparado para recibir el contenido.
+- Instrucciones de prueba: pasos para levantar el proyecto localmente y verificar el correcto funcionamiento.
+
+Si quieres, adapto estas instrucciones para un documento de entrega formal (sin código), o genero un checklist de evaluación que los estudiantes puedan seguir al entregar la práctica.
+
+Archivo actualizado: assets/docs/Instrucciones_Practica_JS.txt
+
+--------------------------------------------------
+INSTRUCCIONES COMPLEMENTARIAS Y ACLARACIONES
+--------------------------------------------------
+
+- El archivo JSON (`menu_mediterraneo.json`) ya está provisto en la carpeta del proyecto. Los precios de los platos están expresados en dólares estadounidenses (USD). El selector de tipo de cambio es obligatorio y debe estar presente en el HTML, con USD seleccionado por defecto.
+
+- El selector de moneda debe tener el id "tipoCambio" y se llena automáticamente con las monedas disponibles. Por defecto, debe mostrar "Dólar estadounidense (USD)".
+
+- Al actualizar el tipo de cambio y renderizar la categoría "Entradas", el script debe enviar un click al botón de la pestaña de Entradas (id="menu-starters-tab") para que quede marcado visualmente como activo.
+
+- Los eventos de los botones de pestañas se gestionan en el script, pero asegúrate de que los IDs de los botones coincidan con los del objeto tabMap en el JS.
+
+- El contenedor <div id="menuTabContent"></div> es donde se insertan los platos de cada categoría. No debe tener contenido fijo, ya que se genera dinámicamente.
+
+- Si una categoría no tiene platos, el script debe mostrar un mensaje como "No hay platos disponibles".
+
+- Si ocurre un error al cargar el JSON, el script debe mostrar un mensaje de error amigable en el contenedor del menú.
+
+- Los estudiantes pueden agregar etiquetas o insignias adicionales (por ejemplo, "vegetariano", "especialidad") si el JSON lo permite, usando elementos <span> o <div> dentro de cada plato.
+
+- Para mejorar la accesibilidad, asegúrate de que las imágenes tengan atributo alt y los botones sean navegables con teclado.
+
+- El flujo recomendado es: cargar el JSON al iniciar, mostrar la primera categoría, y permitir cambiar de categoría y moneda sin recargar la página.
+
+- Si se agregan nuevas categorías, deben agregarse tanto en el HTML (botones) como en el objeto tabMap del script.
+
+- Puedes consultar el script.js para ver ejemplos de cómo se gestionan los eventos y el renderizado dinámico.
+
+--------------------------------------------------
+API DE TIPO DE CAMBIO
+
+Para la conversión de moneda, deben conectarse a los siguientes endpoints de la API pública:
+
+1) Endpoint para obtener tasas de cambio respecto a una moneda base:
+   - URL: https://api.exchangerate-api.com/v4/latest/{BASE}
+   - Propósito: Obtener las tasas de cambio de la moneda base ({BASE}) a otras monedas.
+   - Parámetros: Reemplaza {BASE} por el código de la moneda deseada (por ejemplo, USD, EUR, ARS, etc.).
+   - Ejemplo de uso: Para obtener el tipo de cambio de USD a otras monedas, usa https://api.exchangerate-api.com/v4/latest/USD
+   - Respuesta: Un objeto JSON con la propiedad "rates" que contiene los valores de conversión para cada moneda.
+
+2) Endpoint para obtener la lista de monedas disponibles:
+   - URL: https://api.exchangerate-api.com/v4/currencies
+   - Propósito: Obtener la lista completa de códigos de monedas soportadas por la API.
+   - Parámetros: No requiere parámetros adicionales.
+   - Ejemplo de uso: https://api.exchangerate-api.com/v4/currencies
+   - Respuesta: Un objeto JSON con los códigos y nombres de las monedas disponibles.
+
+Recomendación:
+- Realiza la consulta con jQuery AJAX. Usa el primer endpoint para obtener los valores de conversión y el segundo para poblar el selector de monedas en el HTML.
+
+--------------------------------------------------

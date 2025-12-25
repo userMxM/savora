@@ -1,0 +1,202 @@
+{
+    "Entradas": [
+        {
+            "Nombre": "Hummus clásico",
+            "Descripción": "Crema de garbanzos con tahini, aceite de oliva y limón.",
+            "Precio": 5.5,
+            "Imagen": "apimenu/images/hummus_1024x683.jpg"
+        },
+        {
+            "Nombre": "Tzatziki",
+            "Descripción": "Yogur griego con pepino, ajo y eneldo.",
+            "Precio": 4.8,
+            "Imagen": "apimenu/images/tzatziki_1024x683.jpg"
+        },
+        {
+            "Nombre": "Dolmas",
+            "Descripción": "Hojas de parra rellenas de arroz y hierbas.",
+            "Precio": 6.0,
+            "Imagen": "apimenu/images/dolmas_1024x683.jpg"
+        },
+        {
+            "Nombre": "Pan pita con aceite de oliva",
+            "Descripción": "Pan pita recién horneado acompañado de aceite de oliva virgen.",
+            "Precio": 3.5,
+            "Imagen": "apimenu/images/pan_pita_1024x683.jpg"
+        },
+        {
+            "Nombre": "Mezze variado",
+            "Descripción": "Selección de hummus, baba ganoush y ensalada.",
+            "Precio": 8.9,
+            "Imagen": "apimenu/images/mezze_1024x683.jpg"
+        },
+        {
+            "Nombre": "Baba ganoush",
+            "Descripción": "Crema de berenjena asada con tahini y limón.",
+            "Precio": 5.8,
+            "Imagen": "apimenu/images/baba_ganoush_1024x683.jpg"
+        },
+        {
+            "Nombre": "Falafel",
+            "Descripción": "Croquetas de garbanzos fritas con especias.",
+            "Precio": 6.5,
+            "Imagen": "apimenu/images/falafel_1024x683.jpg"
+        },
+        {
+            "Nombre": "Ensalada griega",
+            "Descripción": "Tomate, pepino, aceitunas y queso feta.",
+            "Precio": 7.2,
+            "Imagen": "apimenu/images/ensalada_griega_1024x683.jpg"
+        }
+    ],
+    "Platos principales": [
+        {
+            "Nombre": "Moussaka",
+            "Descripción": "Pastel de berenjena, carne y bechamel.",
+            "Precio": 14.5,
+            "Imagen": "apimenu/images/moussaka_1024x683.jpg"
+        },
+        {
+            "Nombre": "Paella mediterránea",
+            "Descripción": "Arroz con mariscos, pollo y verduras.",
+            "Precio": 16.0,
+            "Imagen": "apimenu/images/paella_1024x683.jpg"
+        },
+        {
+            "Nombre": "Pollo al limón",
+            "Descripción": "Pollo asado con salsa de limón y hierbas.",
+            "Precio": 13.8,
+            "Imagen": "apimenu/images/pollo_limon_1024x683.jpg"
+        },
+        {
+            "Nombre": "Cordero al horno",
+            "Descripción": "Pierna de cordero con especias mediterráneas.",
+            "Precio": 18.5,
+            "Imagen": "apimenu/images/cordero_1024x683.jpg"
+        },
+        {
+            "Nombre": "Risotto de setas",
+            "Descripción": "Arroz cremoso con setas y parmesano.",
+            "Precio": 15.2,
+            "Imagen": "apimenu/images/risotto_1024x683.jpg"
+        },
+        {
+            "Nombre": "Calamares a la plancha",
+            "Descripción": "Calamares frescos con aceite y limón.",
+            "Precio": 14.0,
+            "Imagen": "apimenu/images/calamares_1024x683.jpg"
+        },
+        {
+            "Nombre": "Pasta al pesto",
+            "Descripción": "Pasta fresca con salsa de albahaca y piñones.",
+            "Precio": 12.9,
+            "Imagen": "apimenu/images/pasta_pesto_1024x683.jpg"
+        },
+        {
+            "Nombre": "Filete de dorada",
+            "Descripción": "Dorada a la parrilla con verduras.",
+            "Precio": 17.0,
+            "Imagen": "apimenu/images/dorada_1024x683.jpg"
+        }
+    ],
+    "Postres": [
+        {
+            "Nombre": "Baklava",
+            "Descripción": "Hojaldre con nueces y miel.",
+            "Precio": 6.5,
+            "Imagen": "apimenu/images/baklava_1024x683.jpg"
+        },
+        {
+            "Nombre": "Galaktoboureko",
+            "Descripción": "Pastel griego relleno de crema.",
+            "Precio": 7.0,
+            "Imagen": "apimenu/images/galaktoboureko_1024x683.jpg"
+        },
+        {
+            "Nombre": "Tarta de limón",
+            "Descripción": "Tarta fresca con crema de limón.",
+            "Precio": 5.8,
+            "Imagen": "apimenu/images/tarta_limon_1024x683.jpg"
+        },
+        {
+            "Nombre": "Helado artesanal",
+            "Descripción": "Helado de pistacho y vainilla.",
+            "Precio": 4.9,
+            "Imagen": "apimenu/images/helado_1024x683.jpg"
+        },
+        {
+            "Nombre": "Yogur con miel y nueces",
+            "Descripción": "Yogur griego con miel y nueces.",
+            "Precio": 5.2,
+            "Imagen": "apimenu/images/yogur_miel_1024x683.jpg"
+        },
+        {
+            "Nombre": "Pastel de almendra",
+            "Descripción": "Pastel suave con almendras.",
+            "Precio": 6.0,
+            "Imagen": "apimenu/images/pastel_almendra_1024x683.jpg"
+        },
+        {
+            "Nombre": "Fruta fresca",
+            "Descripción": "Selección de frutas mediterráneas.",
+            "Precio": 4.5,
+            "Imagen": "apimenu/images/fruta_fresca_1024x683.jpg"
+        },
+        {
+            "Nombre": "Tarta de queso",
+            "Descripción": "Tarta cremosa con base de galleta.",
+            "Precio": 6.8,
+            "Imagen": "apimenu/images/tarta_queso_1024x683.jpg"
+        }
+    ],
+    "Bebidas": [
+        {
+            "Nombre": "Vino tinto",
+            "Descripción": "Vino tinto mediterráneo de la casa.",
+            "Precio": 4.5,
+            "Imagen": "apimenu/images/vino_tinto_1024x683.jpg"
+        },
+        {
+            "Nombre": "Vino blanco",
+            "Descripción": "Vino blanco fresco y afrutado.",
+            "Precio": 4.5,
+            "Imagen": "apimenu/images/vino_blanco_1024x683.jpg"
+        },
+        {
+            "Nombre": "Cerveza artesanal",
+            "Descripción": "Cerveza mediterránea artesanal.",
+            "Precio": 3.8,
+            "Imagen": "apimenu/images/cerveza_artesanal_1024x683.jpg"
+        },
+        {
+            "Nombre": "Agua mineral",
+            "Descripción": "Agua mineral natural.",
+            "Precio": 2.0,
+            "Imagen": "apimenu/images/agua_mineral_1024x683.jpg"
+        },
+        {
+            "Nombre": "Refresco de limón",
+            "Descripción": "Refresco casero de limón.",
+            "Precio": 2.5,
+            "Imagen": "apimenu/images/refresco_limon_1024x683.jpg"
+        },
+        {
+            "Nombre": "Té de hierbas",
+            "Descripción": "Infusión de hierbas mediterráneas.",
+            "Precio": 2.8,
+            "Imagen": "apimenu/images/te_hierbas_1024x683.jpg"
+        },
+        {
+            "Nombre": "Café espresso",
+            "Descripción": "Café espresso intenso.",
+            "Precio": 2.2,
+            "Imagen": "apimenu/images/cafe_espresso_1024x683.jpg"
+        },
+        {
+            "Nombre": "Capuchino",
+            "Descripción": "Café con leche y espuma.",
+            "Precio": 2.8,
+            "Imagen": "apimenu/images/capuchino_1024x683.jpg"
+        }
+    ]
+}
